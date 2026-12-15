@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#140f0f" />
+    <title>Wheel of Fortune</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%231e1a1b' stroke='%23ffb300' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%23ffb300'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/styles/main.css" />
+  </head>
+
+  <body>
+    <div id="app" class="app-shell">
+      <main class="workspace">
+        <section class="stage-section" aria-label="Wheel Stage">
+          <div class="stage-status-wrap" aria-live="polite">
+            <div id="status-pill" class="status-pill">
+              <span id="status-kicker" class="status-kicker">Sector</span>
+              <strong id="status-value" class="status-value">1</strong>
+            </div>
+          </div>
+
+          <div id="wheel-stage" class="wheel-stage"></div>
+        </section>
+
+        <aside class="control-dock" aria-label="Controls">
+          <div class="dock-primary">
+            <button type="button" id="btn-spin-random" class="spin-cta">
+              <svg class="spin-cta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12a9 9 0 1 1-2.64-6.36" />
+                <polyline points="21 3 21 9 15 9" />
+              </svg>
+              <span class="spin-cta-text">Random</span>
+              <kbd class="spin-cta-kbd">Space</kbd>
+            </button>
+          </div>
+
+          <div class="dock-sectors">
+            <div id="sector-grid" class="sector-grid"></div>
+          </div>
+        </aside>
+      </main>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
